@@ -1,11 +1,12 @@
-# -----------------------------------------------------------
-# CITATION file created with {cffr} R package, v0.5.0
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
 # See also: https://docs.ropensci.org/cffr/
-# -----------------------------------------------------------
-
+# ------------------------------------------------
+ 
 cff-version: 1.2.0
-message: 'To cite package "biogasoutcomesmalawi" in publications use:'
-type: software
+message: If you use this dataset, please cite both the data package and the original
+  articles listed under references.
+type: dataset
 license: CC-BY-4.0
 title: 'biogasoutcomesmalawi: Data for 61 semi-structured interviews with biogas owners
   in Malawi'
@@ -39,9 +40,60 @@ authors:
   given-names: Elizabeth
   email: tilleye@ethz.ch
   orcid: https://orcid.org/0000-0002-2095-9724
+repository-code: https://github.com/openwashdata/biogasoutcomesmalawi
+url: https://github.com/openwashdata/biogasoutcomesmalawi
 date-released: '2023-08-28'
 contact:
 - family-names: Schöbitz
   given-names: Lars
   email: lschoebitz@ethz.ch
   orcid: https://orcid.org/0000-0003-2196-5015
+keywords:
+- open data
+- washdata
+- biogas
+- energy
+- interviews
+- qualitative data
+- Malawi
+- interview-data
+- malawi
+- opendata
+- openwashdata
+- r
+references:
+- type: article
+  title: 'Uncovering Biogas Outcomes: Tales of Hubris, Hope, and Failure From Southern
+    Malawi'
+  authors:
+  - family-names: Kalina
+    given-names: Marc
+    orcid: https://orcid.org/0000-0002-6335-3845
+  - family-names: Kwangulero
+    given-names: Jonathan
+  - family-names: Ogwang
+    given-names: Jonathan Òlal
+  - family-names: Williams
+    given-names: Natalie Boyd
+  - family-names: Tilley
+    given-names: Elizabeth
+  journal: Natural Resources Forum
+  year: '2026'
+  issue: '2026'
+  doi: 10.1111/1477-8947.70072
+- type: article
+  title: 'From potential to practice: rethinking Africa’s biogas revolution'
+  authors:
+  - family-names: Kalina
+    given-names: Marc
+    orcid: https://orcid.org/0000-0002-6335-3845
+  - family-names: Ogwang
+    given-names: Jonathan Òlal
+  - family-names: Tilley
+    given-names: Elizabeth
+  journal: Humanities and Social Sciences Communications
+  year: '2022'
+  volume: '9'
+  issue: '1'
+  doi: 10.1057/s41599-022-01396-x
+

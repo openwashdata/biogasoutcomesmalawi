@@ -14,6 +14,7 @@
   "datePublished": "2023-08-28",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "isAccessibleForFree": true,
+  "keywords": ["open data", "washdata", "biogas", "energy", "interviews", "qualitative data", "Malawi"],
   "creator": [
     {
       "@type": "Person",
@@ -69,13 +70,34 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "openwashdata",
     "url": "https://openwashdata.org/pages/gallery/data/"
   },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Southern Region, Malawi"
+  },
+  "temporalCoverage": "2021-05-31/2022-12-12",
+  "isBasedOn": ["https://doi.org/10.1111/1477-8947.70072", "https://doi.org/10.1057/s41599-022-01396-x"],
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -108,13 +130,13 @@
       "@type": "DataDownload",
       "name": "biogasoutcomesmalawi.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/biogasoutcomesmalawi/main/inst/extdata/biogasoutcomesmalawi.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/biogasoutcomesmalawi/v0.0.1/inst/extdata/biogasoutcomesmalawi.csv"
     },
     {
       "@type": "DataDownload",
       "name": "biogasoutcomesmalawi.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/biogasoutcomesmalawi/main/inst/extdata/biogasoutcomesmalawi.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/biogasoutcomesmalawi/v0.0.1/inst/extdata/biogasoutcomesmalawi.xlsx"
     }
   ]
 }
